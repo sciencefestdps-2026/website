@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Explore all events at SCIENTIA X 2026."
+    />
+    <title>Events | SCIENTIA X 2026</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas"></canvas>
+    <div id="site-header"></div>
+
+    <main>
+      <section class="section page-hero">
+        <div class="container">
+          <span class="badge">Signature Challenges</span>
+          <h1 class="section-title">Featured Events</h1>
+          <p class="section-subtitle">
+            Eight flagship competitions with futuristic, glowing experiences
+            across STEM domains.
+          </p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="#register" data-open-modal
+              >Register Now</a
+            >
+            <a class="btn btn-outline" href="schedule.html">View Schedule</a>
+            <a
+              class="btn btn-ghost"
+              href="https://forms.gle/your-form-link"
+              target="_blank"
+              rel="noopener"
+              >Join the Event</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="grid-cards">
+            <div class="event-card reveal">
+              <div class="event-icon">🧠</div>
+              <h3>MindMaze Mathematics Carnival</h3>
+              <p>
+                Strategic puzzles, rapid math rounds, and logic circuits for
+                sharp minds.
+              </p>
+              <div class="event-meta">
+                <span>Team Size: 2</span>
+                <span>Duration: 2 hrs</span>
+              </div>
+            </div>
+            <div class="event-card reveal">
+              <div class="event-icon">🚀</div>
+              <h3>Innovator's Arena</h3>
+              <p>
+                Present breakthrough prototypes and futuristic solutions for
+                global challenges.
+              </p>
+              <div class="event-meta">
+                <span>Team Size: 3-4</span>
+                <span>Duration: 3 hrs</span>
+              </div>
+            </div>
+            <div class="event-card reveal">
+              <div class="event-icon">📸</div>
+              <h3>Lens of Science Challenge</h3>
+              <p>
+                Capture science in action through photography and visual
+                storytelling.
+              </p>
+              <div class="event-meta">
+                <span>Team Size: 2</span>
+                <span>Duration: 3 hrs</span>
+              </div>
+            </div>
+            <div class="event-card reveal">
+              <div class="event-icon">🎬</div>
+              <h3>SciViral Meme & Reel Battle</h3>
+              <p>
+                Create impactful science media that blends humor, insight, and
+                virality.
+              </p>
+              <div class="event-meta">
+                <span>Team Size: 1-3</span>
+                <span>Duration: 1 hr</span>
+              </div>
+            </div>
+            <div class="event-card reveal">
+              <div class="event-icon">🕵️</div>
+              <h3>CSI: Science Detective Challenge</h3>
+              <p>
+                Decode evidence, analyze clues, and solve a scientific mystery.
+              </p>
+              <div class="event-meta">
+                <span>Team Size: 3</span>
+                <span>Duration: 2 hrs</span>
+              </div>
+            </div>
+            <div class="event-card reveal">
+              <div class="event-icon">💻</div>
+              <h3>CodeStorm Hackathon</h3>
+              <p>
+                Build practical, high-impact solutions in a collaborative coding
+                sprint.
+              </p>
+              <div class="event-meta">
+                <span>Team Size: 3-5</span>
+                <span>Duration: 6 hrs</span>
+              </div>
+            </div>
+            <div class="event-card reveal">
+              <div class="event-icon">🏎️</div>
+              <h3>RoboRush Grand Prix</h3>
+              <p>
+                Test speed, control, and innovation in a thrilling robotics race
+                arena.
+              </p>
+              <div class="event-meta">
+                <span>Team Size: 2-4</span>
+                <span>Duration: 2 hrs</span>
+              </div>
+            </div>
+            <div class="event-card reveal">
+              <div class="event-icon">🧬</div>
+              <h3>BioX Mystery Box Challenge</h3>
+              <p>
+                Solve biological enigmas and craft responses under time
+                pressure.
+              </p>
+              <div class="event-meta">
+                <span>Team Size: 2-3</span>
+                <span>Duration: 3 hrs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <div class="modal" id="registration-modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Close">×</button>
+        <h3>Event Registration</h3>
+        <p>
+          Submit your preliminary details. Final confirmation will be shared by
+          the organizing committee.
+        </p>
+        <div class="form-group">
+          <label for="schoolName">School Name</label>
+          <input id="schoolName" type="text" placeholder="Enter school name" />
+        </div>
+        <div class="form-group">
+          <label for="teamLead">Team Lead</label>
+          <input id="teamLead" type="text" placeholder="Lead participant name" />
+        </div>
+        <div class="form-group">
+          <label for="eventSelect">Select Event</label>
+          <select id="eventSelect">
+            <option>MindMaze Mathematics Carnival</option>
+            <option>Innovator's Arena</option>
+            <option>Lens of Science Challenge</option>
+            <option>SciViral Meme & Reel Battle</option>
+            <option>CSI: Science Detective Challenge</option>
+            <option>CodeStorm Hackathon</option>
+            <option>RoboRush Grand Prix</option>
+            <option>BioX Mystery Box Challenge</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="notes">Notes</label>
+          <textarea id="notes" rows="3" placeholder="Any special requests"></textarea>
+        </div>
+        <button class="btn btn-primary" type="button">
+          Submit Interest
+        </button>
+      </div>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
+

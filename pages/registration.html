@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Register for SCIENTIA X 2026 with transparent pricing and online payment."
+    />
+    <title>Registration | SCIENTIA X 2026</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas"></canvas>
+    <div id="site-header"></div>
+
+    <main>
+      <section class="section page-hero">
+        <div class="container">
+          <span class="badge">Secure Your Spot</span>
+          <h1 class="section-title">Registration & Passes</h1>
+          <p class="section-subtitle">
+            Simple, transparent pricing with online payment support and QR
+            registration.
+          </p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="#register" data-open-modal
+              >Register Now</a
+            >
+            <a
+              class="btn btn-ghost"
+              href="https://forms.gle/your-form-link"
+              target="_blank"
+              rel="noopener"
+              >Join the Event</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="pricing-grid">
+            <div class="pricing-card reveal">
+              <h3>Individual Events</h3>
+              <div class="pricing-price">₹50</div>
+              <ul>
+                <li>Single participant entry</li>
+                <li>Choose any one event</li>
+              </ul>
+            </div>
+            <div class="pricing-card reveal">
+              <h3>Team Events</h3>
+              <div class="pricing-price">₹200</div>
+              <ul>
+                <li>Per team registration</li>
+                <li>Multi-member participation</li>
+              </ul>
+            </div>
+            <div class="pricing-card reveal">
+              <h3>Fest Pass</h3>
+              <div class="pricing-price">₹300</div>
+              <ul>
+                <li>All access for students</li>
+                <li>Priority entry</li>
+              </ul>
+            </div>
+            <div class="pricing-card reveal">
+              <h3>External Schools</h3>
+              <div class="pricing-price">₹500</div>
+              <ul>
+                <li>Per team</li>
+                <li>Includes mentor access</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="payment-panel glass">
+            <div>
+              <h3>Online Payment</h3>
+              <p>
+                Use the QR code or payment details shared by the organizing team
+                for a seamless registration experience.
+              </p>
+              <a class="btn btn-primary" href="#register" data-open-modal
+                >Register Now</a
+              >
+              <a
+                class="btn btn-outline"
+                href="https://forms.gle/your-form-link"
+                target="_blank"
+                rel="noopener"
+                >Join the Event</a
+              >
+            </div>
+            <div class="qr-placeholder">QR Code Placeholder</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <div class="modal" id="registration-modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Close">×</button>
+        <h3>Event Registration</h3>
+        <p>
+          Submit your preliminary details. Final confirmation will be shared by
+          the organizing committee.
+        </p>
+        <div class="form-group">
+          <label for="schoolName">School Name</label>
+          <input id="schoolName" type="text" placeholder="Enter school name" />
+        </div>
+        <div class="form-group">
+          <label for="teamLead">Team Lead</label>
+          <input id="teamLead" type="text" placeholder="Lead participant name" />
+        </div>
+        <div class="form-group">
+          <label for="eventSelect">Select Event</label>
+          <select id="eventSelect">
+            <option>MindMaze Mathematics Carnival</option>
+            <option>Innovator's Arena</option>
+            <option>Lens of Science Challenge</option>
+            <option>SciViral Meme & Reel Battle</option>
+            <option>CSI: Science Detective Challenge</option>
+            <option>CodeStorm Hackathon</option>
+            <option>RoboRush Grand Prix</option>
+            <option>BioX Mystery Box Challenge</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="notes">Notes</label>
+          <textarea id="notes" rows="3" placeholder="Any special requests"></textarea>
+        </div>
+        <button class="btn btn-primary" type="button">
+          Submit Interest
+        </button>
+      </div>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
+

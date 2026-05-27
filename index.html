@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="SCIENTIA X 2026 — DPS Ranchi's futuristic science festival for innovation, coding, robotics, and discovery."
+    />
+    <title>SCIENTIA X 2026 | The Ultimate Science Festival</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas"></canvas>
+    <div id="site-header"></div>
+
+    <main>
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div>
+            <span class="badge">Innovate • Investigate • Inspire</span>
+            <h1>SCIENTIA X 2026</h1>
+            <p class="subtitle">
+              The ultimate inter-school science festival blending innovation,
+              robotics, coding, investigation, and futuristic discovery.
+            </p>
+            <div class="cta-group">
+              <a class="btn btn-primary" href="#register" data-open-modal
+                >Register Now</a
+              >
+              <a class="btn btn-outline" href="pages/events.html"
+                >Explore Events</a
+              >
+              <a
+                class="btn btn-ghost"
+                id="join-event"
+                href="https://forms.gle/your-form-link"
+                target="_blank"
+                rel="noopener"
+                >Join the Event</a
+              >
+            </div>
+            <div class="countdown glass" data-date="2026-07-05T09:00:00">
+              <div class="time-box">
+                <span id="days">00</span>
+                <small>Days</small>
+              </div>
+              <div class="time-box">
+                <span id="hours">00</span>
+                <small>Hours</small>
+              </div>
+              <div class="time-box">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+              </div>
+              <div class="time-box">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual glass">
+            <div class="visual-card">
+              <span>⚛️</span>
+              <h3>Innovation Expo</h3>
+              <p>
+                Showcase cutting-edge STEM ideas with real-world impact and
+                futuristic prototypes.
+              </p>
+            </div>
+            <div class="visual-card">
+              <span>🤖</span>
+              <h3>Robotics & Coding</h3>
+              <p>
+                Battle with algorithms, automate solutions, and race your
+                robots to victory.
+              </p>
+            </div>
+            <div class="visual-card">
+              <span>🔬</span>
+              <h3>Scientific Discovery</h3>
+              <p>
+                Investigate mysteries, solve puzzles, and decode scientific
+                clues with your team.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="container stats">
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="300">0</div>
+            <div class="stat-label">Expected Participants</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="8">0</div>
+            <div class="stat-label">Flagship Events</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="2">0</div>
+            <div class="stat-label">Festival Days</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="20">0</div>
+            <div class="stat-label">Partner Schools</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Explore the Festival</h2>
+          <p class="section-subtitle">
+            Navigate the festival essentials, from events and schedules to
+            awards, committee, and gallery highlights.
+          </p>
+          <div class="grid-cards">
+            <a class="link-card reveal" href="pages/about.html">
+              <div class="link-icon">📘</div>
+              <h3>About Scientia X</h3>
+              <p>Festival vision, theme, and core experience.</p>
+            </a>
+            <a class="link-card reveal" href="pages/events.html">
+              <div class="link-icon">🧪</div>
+              <h3>Events</h3>
+              <p>All eight flagship competitions and challenges.</p>
+            </a>
+            <a class="link-card reveal" href="pages/schedule.html">
+              <div class="link-icon">🗓️</div>
+              <h3>Schedule</h3>
+              <p>Two-day timeline with rounds and ceremonies.</p>
+            </a>
+            <a class="link-card reveal" href="pages/registration.html">
+              <div class="link-icon">📝</div>
+              <h3>Registration</h3>
+              <p>Fees, passes, and online payment support.</p>
+            </a>
+            <a class="link-card reveal" href="pages/awards.html">
+              <div class="link-icon">🏆</div>
+              <h3>Awards</h3>
+              <p>Recognitions for innovation, coding, and teamwork.</p>
+            </a>
+            <a class="link-card reveal" href="pages/committee.html">
+              <div class="link-icon">🎓</div>
+              <h3>Organizing Committee</h3>
+              <p>Leadership teams shaping the festival.</p>
+            </a>
+            <a class="link-card reveal" href="pages/gallery.html">
+              <div class="link-icon">🖼️</div>
+              <h3>Gallery</h3>
+              <p>Robotics, coding, science, and innovation snapshots.</p>
+            </a>
+            <a class="link-card reveal" href="pages/sponsors.html">
+              <div class="link-icon">🤝</div>
+              <h3>Sponsors</h3>
+              <p>Partners empowering young innovators.</p>
+            </a>
+            <a class="link-card reveal" href="pages/faq.html">
+              <div class="link-icon">❓</div>
+              <h3>FAQ</h3>
+              <p>Quick answers for schools and participants.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <div class="modal" id="registration-modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Close">×</button>
+        <h3>Event Registration</h3>
+        <p>
+          Submit your preliminary details. Final confirmation will be shared by
+          the organizing committee.
+        </p>
+        <div class="form-group">
+          <label for="schoolName">School Name</label>
+          <input id="schoolName" type="text" placeholder="Enter school name" />
+        </div>
+        <div class="form-group">
+          <label for="teamLead">Team Lead</label>
+          <input id="teamLead" type="text" placeholder="Lead participant name" />
+        </div>
+        <div class="form-group">
+          <label for="eventSelect">Select Event</label>
+          <select id="eventSelect">
+            <option>MindMaze Mathematics Carnival</option>
+            <option>Innovator's Arena</option>
+            <option>Lens of Science Challenge</option>
+            <option>SciViral Meme & Reel Battle</option>
+            <option>CSI: Science Detective Challenge</option>
+            <option>CodeStorm Hackathon</option>
+            <option>RoboRush Grand Prix</option>
+            <option>BioX Mystery Box Challenge</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="notes">Notes</label>
+          <textarea id="notes" rows="3" placeholder="Any special requests"></textarea>
+        </div>
+        <button class="btn btn-primary" type="button">
+          Submit Interest
+        </button>
+      </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+

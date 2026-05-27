@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="About SCIENTIA X 2026 — the ultimate science festival at DPS Ranchi."
+    />
+    <title>About | SCIENTIA X 2026</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas"></canvas>
+    <div id="site-header"></div>
+
+    <main>
+      <section class="section page-hero">
+        <div class="container">
+          <span class="badge">About the Festival</span>
+          <h1 class="section-title">SCIENTIA X 2026</h1>
+          <p class="section-subtitle">
+            A premium 2-day inter-school science festival for Plus 2 students,
+            celebrating innovation, robotics, coding, investigation, and
+            scientific storytelling.
+          </p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="#register" data-open-modal
+              >Register Now</a
+            >
+            <a class="btn btn-outline" href="events.html">Explore Events</a>
+            <a
+              class="btn btn-ghost"
+              href="https://forms.gle/your-form-link"
+              target="_blank"
+              rel="noopener"
+              >Join the Event</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Festival Experience</h2>
+          <p class="section-subtitle">
+            SCIENTIA X is a 2-day inter-school science festival designed for
+            Plus 2 students featuring innovation, coding, robotics,
+            investigation challenges, mathematics competitions, biology
+            puzzles, science media creation, and engineering battles.
+          </p>
+          <div class="grid-cards">
+            <div class="profile-card reveal">
+              <h3>Innovation + Research</h3>
+              <p>Prototype solutions, pitch ideas, and solve real-world issues.</p>
+            </div>
+            <div class="profile-card reveal">
+              <h3>STEM Challenges</h3>
+              <p>Compete across math, coding, biology, and investigation arenas.</p>
+            </div>
+            <div class="profile-card reveal">
+              <h3>Futuristic Aesthetics</h3>
+              <p>Experience a modern, tech-forward, academic environment.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <div class="modal" id="registration-modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Close">×</button>
+        <h3>Event Registration</h3>
+        <p>
+          Submit your preliminary details. Final confirmation will be shared by
+          the organizing committee.
+        </p>
+        <div class="form-group">
+          <label for="schoolName">School Name</label>
+          <input id="schoolName" type="text" placeholder="Enter school name" />
+        </div>
+        <div class="form-group">
+          <label for="teamLead">Team Lead</label>
+          <input id="teamLead" type="text" placeholder="Lead participant name" />
+        </div>
+        <div class="form-group">
+          <label for="eventSelect">Select Event</label>
+          <select id="eventSelect">
+            <option>MindMaze Mathematics Carnival</option>
+            <option>Innovator's Arena</option>
+            <option>Lens of Science Challenge</option>
+            <option>SciViral Meme & Reel Battle</option>
+            <option>CSI: Science Detective Challenge</option>
+            <option>CodeStorm Hackathon</option>
+            <option>RoboRush Grand Prix</option>
+            <option>BioX Mystery Box Challenge</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="notes">Notes</label>
+          <textarea id="notes" rows="3" placeholder="Any special requests"></textarea>
+        </div>
+        <button class="btn btn-primary" type="button">
+          Submit Interest
+        </button>
+      </div>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
+

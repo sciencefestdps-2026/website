@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Organizing committee for SCIENTIA X 2026."
+    />
+    <title>Committee | SCIENTIA X 2026</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas"></canvas>
+    <div id="site-header"></div>
+
+    <main>
+      <section class="section page-hero">
+        <div class="container">
+          <span class="badge">Leadership & Teams</span>
+          <h1 class="section-title">Organizing Committee</h1>
+          <p class="section-subtitle">
+            A dedicated leadership team ensuring a premium, safe, and inspiring
+            festival experience.
+          </p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="#register" data-open-modal
+              >Register Now</a
+            >
+            <a class="btn btn-outline" href="registration.html"
+              >Registration Info</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="grid-cards">
+            <div class="profile-card reveal">
+              <h3>Festival Director</h3>
+              <p>Guiding vision, academic excellence, and festival governance.</p>
+            </div>
+            <div class="profile-card reveal">
+              <h3>Student Head Coordinator</h3>
+              <p>Student leadership, communications, and on-ground execution.</p>
+            </div>
+            <div class="profile-card reveal">
+              <h3>Registration Team</h3>
+              <p>Participant onboarding, desk management, and helpdesk.</p>
+            </div>
+            <div class="profile-card reveal">
+              <h3>Finance Team</h3>
+              <p>Budgeting, payments, and financial operations.</p>
+            </div>
+            <div class="profile-card reveal">
+              <h3>Technical Team</h3>
+              <p>Audio-visuals, digital systems, and tech support.</p>
+            </div>
+            <div class="profile-card reveal">
+              <h3>Stage & Logistics Team</h3>
+              <p>Event flow, staging, and venue coordination.</p>
+            </div>
+            <div class="profile-card reveal">
+              <h3>Photography & Media Team</h3>
+              <p>Coverage, press releases, and social media updates.</p>
+            </div>
+            <div class="profile-card reveal">
+              <h3>Judging Coordination Team</h3>
+              <p>Evaluator onboarding, scoring, and results management.</p>
+            </div>
+            <div class="profile-card reveal">
+              <h3>Safety & Discipline Team</h3>
+              <p>Campus safety, protocols, and student well-being.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <div class="modal" id="registration-modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Close">×</button>
+        <h3>Event Registration</h3>
+        <p>
+          Submit your preliminary details. Final confirmation will be shared by
+          the organizing committee.
+        </p>
+        <div class="form-group">
+          <label for="schoolName">School Name</label>
+          <input id="schoolName" type="text" placeholder="Enter school name" />
+        </div>
+        <div class="form-group">
+          <label for="teamLead">Team Lead</label>
+          <input id="teamLead" type="text" placeholder="Lead participant name" />
+        </div>
+        <div class="form-group">
+          <label for="eventSelect">Select Event</label>
+          <select id="eventSelect">
+            <option>MindMaze Mathematics Carnival</option>
+            <option>Innovator's Arena</option>
+            <option>Lens of Science Challenge</option>
+            <option>SciViral Meme & Reel Battle</option>
+            <option>CSI: Science Detective Challenge</option>
+            <option>CodeStorm Hackathon</option>
+            <option>RoboRush Grand Prix</option>
+            <option>BioX Mystery Box Challenge</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="notes">Notes</label>
+          <textarea id="notes" rows="3" placeholder="Any special requests"></textarea>
+        </div>
+        <button class="btn btn-primary" type="button">
+          Submit Interest
+        </button>
+      </div>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
+

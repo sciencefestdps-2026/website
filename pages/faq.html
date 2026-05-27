@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Frequently asked questions for SCIENTIA X 2026."
+    />
+    <title>FAQ | SCIENTIA X 2026</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas"></canvas>
+    <div id="site-header"></div>
+
+    <main>
+      <section class="section page-hero">
+        <div class="container">
+          <span class="badge">Need Help?</span>
+          <h1 class="section-title">Frequently Asked Questions</h1>
+          <p class="section-subtitle">
+            Quick answers to help teams prepare for SCIENTIA X.
+          </p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="#register" data-open-modal
+              >Register Now</a
+            >
+            <a class="btn btn-outline" href="registration.html"
+              >Registration Info</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="faq">
+            <div class="faq-item reveal">
+              <div class="faq-question">
+                Who can participate in SCIENTIA X?
+                <span>+</span>
+              </div>
+              <div class="faq-answer">
+                Plus 2 students from DPS Ranchi and invited schools are welcome.
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <div class="faq-question">
+                Can we register for multiple events?
+                <span>+</span>
+              </div>
+              <div class="faq-answer">
+                Yes, teams can register for multiple events based on their
+                interests and schedule availability.
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <div class="faq-question">
+                Is the festival open to external schools?
+                <span>+</span>
+              </div>
+              <div class="faq-answer">
+                Absolutely. External schools can register with the dedicated
+                external team fee.
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <div class="faq-question">
+                Where will the event be hosted?
+                <span>+</span>
+              </div>
+              <div class="faq-answer">
+                DPS Ranchi campus with designated innovation labs and arenas.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <div class="modal" id="registration-modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Close">×</button>
+        <h3>Event Registration</h3>
+        <p>
+          Submit your preliminary details. Final confirmation will be shared by
+          the organizing committee.
+        </p>
+        <div class="form-group">
+          <label for="schoolName">School Name</label>
+          <input id="schoolName" type="text" placeholder="Enter school name" />
+        </div>
+        <div class="form-group">
+          <label for="teamLead">Team Lead</label>
+          <input id="teamLead" type="text" placeholder="Lead participant name" />
+        </div>
+        <div class="form-group">
+          <label for="eventSelect">Select Event</label>
+          <select id="eventSelect">
+            <option>MindMaze Mathematics Carnival</option>
+            <option>Innovator's Arena</option>
+            <option>Lens of Science Challenge</option>
+            <option>SciViral Meme & Reel Battle</option>
+            <option>CSI: Science Detective Challenge</option>
+            <option>CodeStorm Hackathon</option>
+            <option>RoboRush Grand Prix</option>
+            <option>BioX Mystery Box Challenge</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="notes">Notes</label>
+          <textarea id="notes" rows="3" placeholder="Any special requests"></textarea>
+        </div>
+        <button class="btn btn-primary" type="button">
+          Submit Interest
+        </button>
+      </div>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
+
