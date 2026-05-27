@@ -1,6 +1,4 @@
-const getBasePath = () =>
-  window.location.pathname.includes("/pages/") ? ".." : ".";
-
+// Layout injection is handled by `assets/js/layout.js` (loaded before this file).
 const markActiveNavLink = () => {
   const currentPage = window.location.pathname.split("/").pop() || "index.html";
   document.querySelectorAll(".nav-links a[data-page]").forEach((link) => {
@@ -9,19 +7,7 @@ const markActiveNavLink = () => {
   });
 };
 
-const loadPartial = async (targetSelector, partialPath, basePath) => {
-  const target = document.querySelector(targetSelector);
-  if (!target) return;
-
-  try {
-    const response = await fetch(partialPath);
-    if (!response.ok) return;
-    const html = await response.text();
-    target.innerHTML = html.replaceAll("{{BASE}}", basePath);
-  } catch (_error) {
-    // Keep the page usable even if partial loading fails.
-  }
-};
+// `setPartialHtml` and `initLayout` come from `layout.js`.
 
 const initNavToggle = () => {
   const navToggle = document.querySelector(".nav-toggle");
@@ -212,16 +198,12 @@ const initPageFeatures = () => {
   initParticleCanvas();
 };
 
-const initLayout = async () => {
-  const basePath = getBasePath();
-  await Promise.all([
-    loadPartial("#site-header", `${basePath}/assets/includes/header.html`, basePath),
-    loadPartial("#site-footer", `${basePath}/assets/includes/footer.html`, basePath)
-  ]);
-  markActiveNavLink();
-};
+// `initLayout` is provided by `layout.js`. After it runs, markActiveNavLink()
+// will set the active nav link.
 
 document.addEventListener("DOMContentLoaded", async () => {
-  await initLayout();
+  if (typeof initLayout === "function") await initLayout();
+  // Ensure nav link activation runs after layout has been injected.
+  markActiveNavLink();
   initPageFeatures();
 });
